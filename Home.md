@@ -59,3 +59,7 @@
 
 ### Server
 * [server-configs nginx](https://github.com/h5bp/server-configs)
+
+#### Public APIs
+* [Todd Motto's public-apis](https://github.com/toddmotto/public-apis)
+* [Global Open Data Index](https://index.okfn.org)
