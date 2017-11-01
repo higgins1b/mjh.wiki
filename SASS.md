@@ -1,0 +1,8 @@
+* [maintainable-responsive-web-design-with-sass](http://callmenick.com/post/maintainable-responsive-web-design-with-sass)
+* [future-sass](http://davidwalsh.name/future-sass)
+* [sass-bootstrap](https://github.com/jlong/sass-bootstrap)
+* [Working with CSS Preprocessors](https://developers.google.com/chrome-developer-tools/docs/css-preprocessors)
+* [lightning-fast-sass-compiling-with-libsass-node-sass-and-grunt-sass](http://benfrain.com/lightning-fast-sass-compiling-with-libsass-node-sass-and-grunt-sass/)
+* [sassc-and-bourbon-it-works](http://www.damln.com/log/sassc-and-bourbon-it-works/)
+* [sassandcompass book](http://sassandcompass.com/)
+* [add-sass-compass-debug-info-for-chrome-web-developer-tools](http://benfrain.com/add-sass-compass-debug-info-for-chrome-web-developer-tools/)
